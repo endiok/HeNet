@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+
+# 训练结果与权重不入库
+res/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# 勿把原始大数据放进本仓库；统一用项目根 datasets/
+/data/
+!frame.jpg
